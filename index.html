@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Web Design Example</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">MyWebsite</div>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to Responsive Design</h1>
+            <p>Building beautiful websites that work on every device</p>
+            <a href="#features" class="cta-button">Get Started</a>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <h2>Our Features</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <h3>Mobile First</h3>
+                <p>Designed with mobile devices in mind, ensuring perfect usability on smartphones and tablets.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Fast Loading</h3>
+                <p>Optimized performance ensures your website loads quickly on any connection speed.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>Beautiful Design</h3>
+                <p>Modern, clean aesthetics that engage users and enhance your brand identity.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" id="about">
+        <div class="content-layout">
+            <div class="content-text">
+                <h2>Responsive Web Design</h2>
+                <p>Responsive web design ensures your website looks great and functions perfectly across all devices -
+                    from desktop computers to tablets and smartphones.</p>
+                <p>Using CSS media queries, we can adapt layouts, typography, and images to provide the best user
+                    experience regardless of screen size.</p>
+                <p>This example demonstrates key responsive design principles including flexible grids, fluid images,
+                    and breakpoints.</p>
+            </div>
+            <div class="content-image">
+                <svg width="100%" height="300" viewBox="0 0 400 300">
+                    <rect width="400" height="300" fill="#667eea" rx="10" />
+                    <rect x="50" y="50" width="300" height="200" fill="white" rx="5" />
+                    <rect x="70" y="70" width="100" height="80" fill="#764ba2" rx="3" />
+                    <rect x="70" y="160" width="260" height="10" fill="#e0e0e0" rx="2" />
+                    <rect x="70" y="180" width="260" height="10" fill="#e0e0e0" rx="2" />
+                    <rect x="70" y="200" width="200" height="10" fill="#e0e0e0" rx="2" />
+                    <rect x="190" y="70" width="140" height="80" fill="#f0f0f0" rx="3" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <p>&copy; 2025 MyWebsite. All rights reserved.</p>
+            <p>Responsive design powered by CSS media queries</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navMenu = document.getElementById('navMenu');
+            navMenu.classList.toggle('active');
+        }
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('navMenu').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+
+</html>
